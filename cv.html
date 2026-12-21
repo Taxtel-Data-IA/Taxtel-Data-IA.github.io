@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CV - Tantely Rabemananjara</title>
+<style>body{margin:0;background:#011a38;color:#fff;font-family:Arial,sans-serif;text-align:center}header{position:sticky;top:0;background:#06274f;padding:12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}a{color:#fff;text-decoration:none;border:1px solid #16b4e6;border-radius:8px;padding:9px 18px}a.main{background:linear-gradient(135deg,#16b4e6,#0062d4)}img{width:min(96%,850px);margin:18px auto;display:block}</style></head>
+<body><header><a class="main" id="dl" download></a><a id="other"></a><a id="back" href="index.html"></a></header><img id="cv" alt="CV">
+<script>const l=new URLSearchParams(location.search).get('lang')=='en'?'en':'fr',f=l=='fr',$=i=>document.getElementById(i);
+document.documentElement.lang=l;$('cv').src=`cv_${l}.jpg`;$('dl').href=`cv_${l}.pdf`;$('dl').download=`CV_Tantely_Rabemananjara_${l.toUpperCase()}.pdf`;
+$('dl').textContent=f?'Télécharger le CV':'Download CV';$('other').href=`cv.html?lang=${f?'en':'fr'}`;$('other').textContent=f?'English':'Français';$('back').textContent=f?'Retour au site':'Back to site';</script></body></html>
